@@ -102,7 +102,7 @@ def haal_feed(url: str) -> str:
 # stilletjes op een stokoude basis door te draaien.
 
 BASIS_STEMPEL = "basis.json"
-NOODROUTE_MAX_DAGEN = 60     # was 14; Max 09-11-2026: solgar.nl blijft dicht, liever verse beschikbaarheid (tot 21-12)
+NOODROUTE_MAX_DAGEN = 100    # was 60; op 21-12-2026 stopte de feed op die grens. Loopt nu t/m 30-01-2027 (basis 22-10)
 
 
 def _lees_stempel() -> dict:
